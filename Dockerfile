@@ -36,11 +36,11 @@ COPY --from=builder /extracted/application/ ./
 USER appuser
 
 # Expose the application port
-EXPOSE 8080
+EXPOSE 8081
 
 # Health check that tests the application's health endpoint
 HEALTHCHECK --interval=15s --timeout=5s --retries=3 --start-period=30s \
-  CMD curl -f http://localhost:8080/actuator/health || exit 1
+  CMD curl -f http://localhost:8081/actuator/health || exit 1
 
 # JVM flags optimized for containers
 # -XX:+UseContainerSupport enables container-aware memory settings
