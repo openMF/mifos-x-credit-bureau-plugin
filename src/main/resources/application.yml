@@ -1,8 +1,8 @@
 spring:
   datasource:
-    url: ${CREDITBUREAU_DB_URL:jdbc:mariadb://localhost:3307/creditbureau}
+    url: ${CREDITBUREAU_DB_URL:jdbc:mariadb://localhost:3306/creditbureau}
     username: ${CREDITBUREAU_DB_USERNAME:root}
-    password: ${CREDITBUREAU_DB_PASSWORD:root}
+    password: ${CREDITBUREAU_DB_PASSWORD:mysql}
     driver-class-name: org.mariadb.jdbc.Driver
   jpa:
     hibernate:
@@ -10,6 +10,8 @@ spring:
     show-sql: false
   liquibase:
     enabled: false
+  jersey:
+    type: filter
 
 server:
   port: 8081

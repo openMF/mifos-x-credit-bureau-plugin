@@ -22,7 +22,7 @@
 
 ## APIs
 ### Base URL
-`http://localhost:8080/api`
+`http://localhost:8081/api`
 ### Authentication
 ```
 #application.properties
@@ -33,7 +33,7 @@ spring.security.user.password=tempPassword123
 #### Option 1
 Use curl
 ```
-curl -X POST -H "Content-Type: application/json" -d '{"username": "tester", "password": "tempPassword123"}' http://localhost:8080/api/authenticate
+curl -X POST -H "Content-Type: application/json" -d '{"username": "tester", "password": "tempPassword123"}' http://localhost:8081/api/authenticate
 ```
 #### Option 2
 Access APIs after registering 
